@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abílio António Trindade · Afagamentos e pavimentos de madeira</title>
+<meta name="description" content="Afagamento e envernizamento, colocação de pavimentos de madeira, flutuante e rodapés nos distritos de Lisboa e Setúbal. No ofício desde 1988. Orçamento gratuito: 962 654 267.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="img/simbolo-maquina.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css?v=20261129">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Abílio António Trindade",
+  "description": "Afagamento e envernizamento, colocação de pavimentos de madeira, flutuante e rodapés.",
+  "telephone": "+351962654267", "email": "abiliotrindade41@gmail.com", "foundingDate": "1997",
+  "address": {"@type": "PostalAddress", "postalCode": "2740-253", "addressLocality": "Porto Salvo", "addressCountry": "PT"},
+  "areaServed": ["Distrito de Lisboa", "Distrito de Setúbal"]}
+</script>
+<style>
+  .abertura { display: grid; grid-template-columns: 1.05fr .95fr; gap: 4rem; align-items: center; padding-block: 3rem 5rem; }
+  .abertura .lead { font-size: 1.15rem; max-width: 40ch; margin: 0 0 2.2rem; color: var(--cinza); }
+  .acoes { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .abertura .comparar { max-height: 74vh; }
+  @media (max-width: 860px) { .abertura { grid-template-columns: 1fr; gap: 2.2rem; padding-top: 1.5rem; } }
+
+  .afag { display: grid; grid-template-columns: 1.25fr .75fr; gap: 3rem; align-items: center; padding: 2.6rem; background: var(--creme); border: 1px solid var(--pessego); }
+  .afag p { margin: 0 0 1.2rem; max-width: 60ch; }
+  .afag h4 { font: 500 .8rem var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--rosa); margin: 0 0 .8rem; }
+  .afag ol { margin: 0; padding: 0; list-style: none; counter-reset: e; }
+  .afag li { counter-increment: e; display: grid; grid-template-columns: 2.2rem 1fr; padding: .55rem 0; border-top: 1px solid var(--pessego); }
+  .afag li::before { content: counter(e); font: 600 1.4rem/1.2 var(--titulo); color: var(--rosa); }
+  .afag img { width: 100%; max-width: 300px; justify-self: center; }
+  @media (max-width: 860px) { .afag { grid-template-columns: 1fr; padding: 1.6rem; } .afag img { max-width: 200px; order: -1; } }
+
+  .outros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3rem; }
+  .outros div { border-top: 2px solid var(--cacau); padding-top: 1.1rem; }
+  .outros p { margin: 0; color: var(--cinza); }
+  @media (max-width: 860px) { .outros { grid-template-columns: 1fr; gap: 1.8rem; } }
+
+  .pavimentos { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 2.5rem; }
+  .pavimentos li { padding: 1.2rem 0; border-top: 1px solid var(--pessego); }
+  .pavimentos b { display: block; font: 600 1.45rem/1.15 var(--titulo); margin-bottom: .3rem; }
+  .pavimentos span { color: var(--cinza); font-size: .98rem; }
+  .padroes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+  .padroes svg { display: block; width: 100%; aspect-ratio: 3 / 2; border-radius: 2px; }
+  .padroes b { display: block; font: 600 1.3rem var(--titulo); margin-top: .55rem; }
+  .padroes span { color: var(--cinza); font-size: .95rem; }
+  .rotulo-sec { font: 500 .8rem var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--rosa); margin: 0 0 1rem; }
+  @media (max-width: 860px) { .pavimentos { grid-template-columns: 1fr 1fr; } .padroes { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .pavimentos { grid-template-columns: 1fr; } }
+
+  .frase { font: italic 500 clamp(1.5rem, 2.8vw, 2.1rem)/1.2 var(--titulo); color: var(--rosa); margin: 0 0 2rem; }
+  .obras-car { max-width: 760px; margin-bottom: 2rem; }
+  .obras-car .slide img { object-fit: contain; background: var(--areia); }
+  .passos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; counter-reset: p; }
+  .passos li { counter-increment: p; border-top: 2px solid var(--cacau); padding-top: 1rem; }
+  .passos li::before { content: counter(p); font: 600 2.6rem/1 var(--titulo); color: var(--rosa); display: block; margin-bottom: .3rem; }
+  .passos b { display: block; font: 600 1.45rem/1.15 var(--titulo); margin-bottom: .3rem; }
+  .passos span { color: var(--cinza); }
+  @media (max-width: 860px) { .passos { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .passos { grid-template-columns: 1fr; } }
+
+  .sobre { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: start; }
+  .ano { font: 700 clamp(5rem, 12vw, 8.5rem)/.85 var(--titulo); color: var(--cacau); margin: 0; }
+  .ano small { display: block; font: 500 .82rem/1.3 var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--rosa); margin-bottom: .6rem; }
+  .sobre p { max-width: 58ch; margin: 0 0 1rem; }
+  @media (max-width: 760px) { .sobre { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+  .contactos { color: var(--creme); }
+  .contactos h2 { color: var(--creme); }
+  .contactos .intro { color: #F2DECF; }
+  .contactos a { color: var(--creme); }
+  .linhas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .linhas h3 { font: 500 .8rem var(--texto); letter-spacing: .16em; text-transform: uppercase; color: var(--pessego); margin: 0 0 .5rem; }
+  .linhas p { margin: 0; font-size: 1.08rem; }
+  .linhas .tel { font: 600 2.4rem/1.1 var(--titulo); text-decoration: none; }
+  .linhas .tel:hover { text-decoration: underline; }
+  .linhas .nota { font-size: .92rem; color: #F2DECF; margin-top: .6rem; }
+  @media (max-width: 860px) { .linhas { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="faixa" aria-hidden="true"></div>
+<header class="wrap topo" id="topo">
+  <a class="marca" href="index.html">
+    <img class="logo-letras" src="img/logotipo-letras.svg" alt="AAT, Afagamentos Abílio Trindade" width="216" height="132">
+    <span class="desde"><small>Afagamentos e pavimentos de madeira</small><small>desde 1988</small></span>
+  </a>
+</header>
+<nav class="menu madeira-escura" aria-label="Menu">
+  <div class="wrap">
+    <a href="index.html#topo" aria-current="page">Início</a>
+    <a href="index.html#servicos">Serviços</a>
+    <a href="index.html#obras">Obras</a>
+    <a href="index.html#sobre">Sobre nós</a>
+    <a href="index.html#contactos">Contactos</a>
+    <a class="menu-tel" href="tel:+351962654267">962 654 267</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap abertura">
+    <div>
+      <h1>Cada chão guarda uma história. Nós voltamos a contá-la.</h1>
+      <p class="lead">Afagamento, envernizamento, colocação de pavimentos de madeira ou flutuantes e rodapés no distrito de Lisboa e arredores. O orçamento é gratuito.</p>
+      <div class="acoes">
+        <a class="botao" href="tel:+351962654267"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg> Ligar 962 654 267</a>
+        <a class="botao claro" href="galeria.html">Ver obras</a>
+      </div>
+    </div>
+    <div>
+      <div class="comparar" style="--proporcao: 1 / 1">
+        <img class="antes" src="img/obras/taco-quadrados-antes.jpg" srcset="img/obras/taco-quadrados-antes-640.jpg 640w, img/obras/taco-quadrados-antes.jpg 1440w" sizes="(max-width: 860px) 100vw, 560px" width="1440" height="1440" alt="Antes: Taco em quadrados recuperado">
+        <img class="depois" src="img/obras/taco-quadrados-depois.jpg" srcset="img/obras/taco-quadrados-depois-640.jpg 640w, img/obras/taco-quadrados-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 560px" width="1440" height="1440" alt="Depois: Taco em quadrados recuperado">
+        <span class="rotulo r-antes">Antes</span><span class="rotulo r-depois">Depois</span>
+        <div class="linha" aria-hidden="true"><div class="pega"></div></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Taco em quadrados recuperado">
+      </div>
+      <p class="comparar-legenda">Recuperação de tacos. Arraste a linha para comparar.</p>
+    </div>
+  </div>
+
+  <section id="servicos" class="alt">
+    <div class="wrap">
+      <h2>Serviços</h2>
+      <p class="intro">Recuperamos pavimentos de madeira e colocamos pavimento novo, com o cuidado de quem faz isto há mais de trinta anos.</p>
+
+      <div class="afag">
+        <div>
+          <h3>Afagamento e envernizamento</h3>
+          <p>O afagamento devolve à madeira a cor e o brilho originais. Retira o verniz gasto, os riscos e as manchas da superfície, e o envernizamento protege o chão para os anos seguintes.</p>
+          <h4>O que inclui</h4>
+          <ol>
+            <li><span>Avaliação do pavimento: espessura da madeira, peças soltas e estado do verniz.</span></li>
+            <li><span>Lixagem com máquina de rolo, em várias passagens com lixas cada vez mais finas, e bordadora junto às paredes e nos cantos.</span></li>
+            <li><span>Betumagem das juntas e pequenas fendas com betume da cor da madeira.</span></li>
+            <li><span>Aspiração do pó antes do verniz e entre demãos.</span></li>
+            <li><span>Envernizamento em várias demãos, com acabamento mate, acetinado ou brilhante.</span></li>
+          </ol>
+        </div>
+        <img src="img/simbolo-maquina.svg" alt="Desenho de uma máquina de afagar" width="300" height="300" loading="lazy">
+      </div>
+
+      <div class="outros">
+        <div><h3>Colocação de pavimentos de madeira</h3><p>Soalho, taco e multicamada, em todos os tipos de madeira, colados ou pregados, com o padrão que escolher.</p></div>
+        <div><h3>Colocação de flutuante</h3><p>Flutuante de madeira ou laminado, assente sobre manta isolante. Uma forma rápida de renovar a casa.</p></div>
+        <div><h3>Colocação de rodapés</h3><p>Rodapés em madeira ou a condizer com o pavimento, para um remate limpo entre o chão e a parede.</p></div>
+      </div>
+
+      <p class="sub" id="pavimentos">Pavimentos</p>
+      <p class="intro">Cada tipo de chão tem as suas vantagens. No orçamento ajudamos a escolher o mais indicado para a sua casa.</p>
+      <ul class="pavimentos">
+        <li><b>Soalho maciço</b><span>Réguas compridas de madeira maciça, como pinho ou carvalho, pregadas ou coladas. É muito duradouro e pode ser afagado várias vezes ao longo da vida.</span></li>
+        <li><b>Taco</b><span>Peças pequenas de madeira maciça coladas ao chão, típicas das casas portuguesas. Permitem padrões como espinha, quadrados ou frisos, e recuperam muito bem com o afagamento.</span></li>
+        <li><b>Multicamada</b><span>Uma camada de madeira natural sobre uma base de contraplacado. É mais estável com a humidade, pode ser colada ou flutuante e admite afagamento conforme a espessura da camada de madeira.</span></li>
+        <li><b>Flutuante de madeira</b><span>Réguas de madeira que encaixam umas nas outras sobre uma manta isolante, sem cola ao chão. Melhora o conforto acústico e coloca-se depressa.</span></li>
+        <li><b>Flutuante laminado</b><span>Réguas de fibra de madeira com acabamento que imita a madeira. É económico e resistente ao desgaste, mas não pode ser afagado e não gosta de água.</span></li>
+        <li><b>Rodapés</b><span>O remate entre o chão e a parede, em madeira maciça, folheada ou lacada, a condizer com o pavimento.</span></li>
+      </ul>
+      <p class="rotulo-sec">Padrões de assentamento</p>
+      <ul class="padroes">
+        <li><svg viewBox="0 0 120 80" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#6E4320"/><rect x="-59.4" y="0.6" width="58.8" height="8.8" fill="#C68A4A"/><rect x="0.6" y="0.6" width="75.8" height="8.8" fill="#A9692F"/><rect x="77.6" y="0.6" width="62.8" height="8.8" fill="#B97B3C"/><rect x="-22.4" y="10.6" width="79.8" height="8.8" fill="#8E5727"/><rect x="58.6" y="10.6" width="66.8" height="8.8" fill="#C68A4A"/><rect x="-45.4" y="20.6" width="83.8" height="8.8" fill="#A9692F"/><rect x="39.6" y="20.6" width="70.8" height="8.8" fill="#B97B3C"/><rect x="111.6" y="20.6" width="87.8" height="8.8" fill="#8E5727"/><rect x="-8.4" y="30.6" width="74.8" height="8.8" fill="#C68A4A"/><rect x="67.6" y="30.6" width="61.8" height="8.8" fill="#A9692F"/><rect x="-31.4" y="40.6" width="78.8" height="8.8" fill="#B97B3C"/><rect x="48.6" y="40.6" width="65.8" height="8.8" fill="#8E5727"/><rect x="115.6" y="40.6" width="82.8" height="8.8" fill="#C68A4A"/><rect x="-54.4" y="50.6" width="69.8" height="8.8" fill="#A9692F"/><rect x="16.6" y="50.6" width="86.8" height="8.8" fill="#B97B3C"/><rect x="104.6" y="50.6" width="73.8" height="8.8" fill="#8E5727"/><rect x="-17.4" y="60.6" width="60.8" height="8.8" fill="#C68A4A"/><rect x="44.6" y="60.6" width="77.8" height="8.8" fill="#A9692F"/><rect x="-40.4" y="70.6" width="64.8" height="8.8" fill="#B97B3C"/><rect x="25.6" y="70.6" width="81.8" height="8.8" fill="#8E5727"/><rect x="108.6" y="70.6" width="68.8" height="8.8" fill="#C68A4A"/></svg><b>Réguas corridas</b><span>O padrão clássico do soalho.</span></li>
+        <li><svg viewBox="0 0 120 80" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#6E4320"/><polygon points="-16,-8 0,-24 0,-16 -16,0" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="-16,8 0,-8 0,0 -16,16" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="-16,24 0,8 0,16 -16,32" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="-16,40 0,24 0,32 -16,48" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="-16,56 0,40 0,48 -16,64" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="-16,72 0,56 0,64 -16,80" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="-16,88 0,72 0,80 -16,96" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="-16,104 0,88 0,96 -16,112" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="-16,120 0,104 0,112 -16,128" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="-16,136 0,120 0,128 -16,144" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="-16,152 0,136 0,144 -16,160" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="0,-32 16,-16 16,-8 0,-24" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="0,-16 16,0 16,8 0,-8" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="0,0 16,16 16,24 0,8" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="0,16 16,32 16,40 0,24" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="0,32 16,48 16,56 0,40" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="0,48 16,64 16,72 0,56" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="0,64 16,80 16,88 0,72" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="0,80 16,96 16,104 0,88" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="0,96 16,112 16,120 0,104" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="0,112 16,128 16,136 0,120" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="0,128 16,144 16,152 0,136" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="16,-8 32,-24 32,-16 16,0" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="16,8 32,-8 32,0 16,16" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="16,24 32,8 32,16 16,32" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="16,40 32,24 32,32 16,48" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="16,56 32,40 32,48 16,64" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="16,72 32,56 32,64 16,80" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="16,88 32,72 32,80 16,96" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="16,104 32,88 32,96 16,112" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="16,120 32,104 32,112 16,128" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="16,136 32,120 32,128 16,144" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="16,152 32,136 32,144 16,160" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="32,-32 48,-16 48,-8 32,-24" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="32,-16 48,0 48,8 32,-8" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="32,0 48,16 48,24 32,8" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="32,16 48,32 48,40 32,24" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="32,32 48,48 48,56 32,40" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="32,48 48,64 48,72 32,56" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="32,64 48,80 48,88 32,72" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="32,80 48,96 48,104 32,88" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="32,96 48,112 48,120 32,104" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="32,112 48,128 48,136 32,120" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="32,128 48,144 48,152 32,136" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="48,-8 64,-24 64,-16 48,0" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="48,8 64,-8 64,0 48,16" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="48,24 64,8 64,16 48,32" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="48,40 64,24 64,32 48,48" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="48,56 64,40 64,48 48,64" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="48,72 64,56 64,64 48,80" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="48,88 64,72 64,80 48,96" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="48,104 64,88 64,96 48,112" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="48,120 64,104 64,112 48,128" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="48,136 64,120 64,128 48,144" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="48,152 64,136 64,144 48,160" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="64,-32 80,-16 80,-8 64,-24" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="64,-16 80,0 80,8 64,-8" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="64,0 80,16 80,24 64,8" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="64,16 80,32 80,40 64,24" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="64,32 80,48 80,56 64,40" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="64,48 80,64 80,72 64,56" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="64,64 80,80 80,88 64,72" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="64,80 80,96 80,104 64,88" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="64,96 80,112 80,120 64,104" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="64,112 80,128 80,136 64,120" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="64,128 80,144 80,152 64,136" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="80,-8 96,-24 96,-16 80,0" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="80,8 96,-8 96,0 80,16" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="80,24 96,8 96,16 80,32" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="80,40 96,24 96,32 80,48" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="80,56 96,40 96,48 80,64" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="80,72 96,56 96,64 80,80" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="80,88 96,72 96,80 80,96" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="80,104 96,88 96,96 80,112" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="80,120 96,104 96,112 80,128" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="80,136 96,120 96,128 80,144" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="80,152 96,136 96,144 80,160" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="96,-32 112,-16 112,-8 96,-24" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="96,-16 112,0 112,8 96,-8" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="96,0 112,16 112,24 96,8" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="96,16 112,32 112,40 96,24" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="96,32 112,48 112,56 96,40" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="96,48 112,64 112,72 96,56" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="96,64 112,80 112,88 96,72" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="96,80 112,96 112,104 96,88" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="96,96 112,112 112,120 96,104" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="96,112 112,128 112,136 96,120" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="96,128 112,144 112,152 96,136" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="112,-8 128,-24 128,-16 112,0" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="112,8 128,-8 128,0 112,16" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="112,24 128,8 128,16 112,32" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="112,40 128,24 128,32 112,48" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="112,56 128,40 128,48 112,64" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="112,72 128,56 128,64 112,80" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="112,88 128,72 128,80 112,96" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/><polygon points="112,104 128,88 128,96 112,112" fill="#8E5727" stroke="#6E4320" stroke-width="1"/><polygon points="112,120 128,104 128,112 112,128" fill="#C68A4A" stroke="#6E4320" stroke-width="1"/><polygon points="112,136 128,120 128,128 112,144" fill="#A9692F" stroke="#6E4320" stroke-width="1"/><polygon points="112,152 128,136 128,144 112,160" fill="#B97B3C" stroke="#6E4320" stroke-width="1"/></svg><b>Espinha</b><span>Peças em zigue-zague, muito usado no taco.</span></li>
+        <li><svg viewBox="0 0 120 80" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#6E4320"/><rect x="0.5" y="0.5" width="19" height="4" fill="#C68A4A"/><rect x="0.5" y="5.5" width="19" height="4" fill="#A9692F"/><rect x="0.5" y="10.5" width="19" height="4" fill="#B97B3C"/><rect x="0.5" y="15.5" width="19" height="4" fill="#8E5727"/><rect x="0.5" y="20.5" width="4" height="19" fill="#C68A4A"/><rect x="5.5" y="20.5" width="4" height="19" fill="#A9692F"/><rect x="10.5" y="20.5" width="4" height="19" fill="#B97B3C"/><rect x="15.5" y="20.5" width="4" height="19" fill="#8E5727"/><rect x="0.5" y="40.5" width="19" height="4" fill="#C68A4A"/><rect x="0.5" y="45.5" width="19" height="4" fill="#A9692F"/><rect x="0.5" y="50.5" width="19" height="4" fill="#B97B3C"/><rect x="0.5" y="55.5" width="19" height="4" fill="#8E5727"/><rect x="0.5" y="60.5" width="4" height="19" fill="#C68A4A"/><rect x="5.5" y="60.5" width="4" height="19" fill="#A9692F"/><rect x="10.5" y="60.5" width="4" height="19" fill="#B97B3C"/><rect x="15.5" y="60.5" width="4" height="19" fill="#8E5727"/><rect x="20.5" y="0.5" width="4" height="19" fill="#C68A4A"/><rect x="25.5" y="0.5" width="4" height="19" fill="#A9692F"/><rect x="30.5" y="0.5" width="4" height="19" fill="#B97B3C"/><rect x="35.5" y="0.5" width="4" height="19" fill="#8E5727"/><rect x="20.5" y="20.5" width="19" height="4" fill="#C68A4A"/><rect x="20.5" y="25.5" width="19" height="4" fill="#A9692F"/><rect x="20.5" y="30.5" width="19" height="4" fill="#B97B3C"/><rect x="20.5" y="35.5" width="19" height="4" fill="#8E5727"/><rect x="20.5" y="40.5" width="4" height="19" fill="#C68A4A"/><rect x="25.5" y="40.5" width="4" height="19" fill="#A9692F"/><rect x="30.5" y="40.5" width="4" height="19" fill="#B97B3C"/><rect x="35.5" y="40.5" width="4" height="19" fill="#8E5727"/><rect x="20.5" y="60.5" width="19" height="4" fill="#C68A4A"/><rect x="20.5" y="65.5" width="19" height="4" fill="#A9692F"/><rect x="20.5" y="70.5" width="19" height="4" fill="#B97B3C"/><rect x="20.5" y="75.5" width="19" height="4" fill="#8E5727"/><rect x="40.5" y="0.5" width="19" height="4" fill="#C68A4A"/><rect x="40.5" y="5.5" width="19" height="4" fill="#A9692F"/><rect x="40.5" y="10.5" width="19" height="4" fill="#B97B3C"/><rect x="40.5" y="15.5" width="19" height="4" fill="#8E5727"/><rect x="40.5" y="20.5" width="4" height="19" fill="#C68A4A"/><rect x="45.5" y="20.5" width="4" height="19" fill="#A9692F"/><rect x="50.5" y="20.5" width="4" height="19" fill="#B97B3C"/><rect x="55.5" y="20.5" width="4" height="19" fill="#8E5727"/><rect x="40.5" y="40.5" width="19" height="4" fill="#C68A4A"/><rect x="40.5" y="45.5" width="19" height="4" fill="#A9692F"/><rect x="40.5" y="50.5" width="19" height="4" fill="#B97B3C"/><rect x="40.5" y="55.5" width="19" height="4" fill="#8E5727"/><rect x="40.5" y="60.5" width="4" height="19" fill="#C68A4A"/><rect x="45.5" y="60.5" width="4" height="19" fill="#A9692F"/><rect x="50.5" y="60.5" width="4" height="19" fill="#B97B3C"/><rect x="55.5" y="60.5" width="4" height="19" fill="#8E5727"/><rect x="60.5" y="0.5" width="4" height="19" fill="#C68A4A"/><rect x="65.5" y="0.5" width="4" height="19" fill="#A9692F"/><rect x="70.5" y="0.5" width="4" height="19" fill="#B97B3C"/><rect x="75.5" y="0.5" width="4" height="19" fill="#8E5727"/><rect x="60.5" y="20.5" width="19" height="4" fill="#C68A4A"/><rect x="60.5" y="25.5" width="19" height="4" fill="#A9692F"/><rect x="60.5" y="30.5" width="19" height="4" fill="#B97B3C"/><rect x="60.5" y="35.5" width="19" height="4" fill="#8E5727"/><rect x="60.5" y="40.5" width="4" height="19" fill="#C68A4A"/><rect x="65.5" y="40.5" width="4" height="19" fill="#A9692F"/><rect x="70.5" y="40.5" width="4" height="19" fill="#B97B3C"/><rect x="75.5" y="40.5" width="4" height="19" fill="#8E5727"/><rect x="60.5" y="60.5" width="19" height="4" fill="#C68A4A"/><rect x="60.5" y="65.5" width="19" height="4" fill="#A9692F"/><rect x="60.5" y="70.5" width="19" height="4" fill="#B97B3C"/><rect x="60.5" y="75.5" width="19" height="4" fill="#8E5727"/><rect x="80.5" y="0.5" width="19" height="4" fill="#C68A4A"/><rect x="80.5" y="5.5" width="19" height="4" fill="#A9692F"/><rect x="80.5" y="10.5" width="19" height="4" fill="#B97B3C"/><rect x="80.5" y="15.5" width="19" height="4" fill="#8E5727"/><rect x="80.5" y="20.5" width="4" height="19" fill="#C68A4A"/><rect x="85.5" y="20.5" width="4" height="19" fill="#A9692F"/><rect x="90.5" y="20.5" width="4" height="19" fill="#B97B3C"/><rect x="95.5" y="20.5" width="4" height="19" fill="#8E5727"/><rect x="80.5" y="40.5" width="19" height="4" fill="#C68A4A"/><rect x="80.5" y="45.5" width="19" height="4" fill="#A9692F"/><rect x="80.5" y="50.5" width="19" height="4" fill="#B97B3C"/><rect x="80.5" y="55.5" width="19" height="4" fill="#8E5727"/><rect x="80.5" y="60.5" width="4" height="19" fill="#C68A4A"/><rect x="85.5" y="60.5" width="4" height="19" fill="#A9692F"/><rect x="90.5" y="60.5" width="4" height="19" fill="#B97B3C"/><rect x="95.5" y="60.5" width="4" height="19" fill="#8E5727"/><rect x="100.5" y="0.5" width="4" height="19" fill="#C68A4A"/><rect x="105.5" y="0.5" width="4" height="19" fill="#A9692F"/><rect x="110.5" y="0.5" width="4" height="19" fill="#B97B3C"/><rect x="115.5" y="0.5" width="4" height="19" fill="#8E5727"/><rect x="100.5" y="20.5" width="19" height="4" fill="#C68A4A"/><rect x="100.5" y="25.5" width="19" height="4" fill="#A9692F"/><rect x="100.5" y="30.5" width="19" height="4" fill="#B97B3C"/><rect x="100.5" y="35.5" width="19" height="4" fill="#8E5727"/><rect x="100.5" y="40.5" width="4" height="19" fill="#C68A4A"/><rect x="105.5" y="40.5" width="4" height="19" fill="#A9692F"/><rect x="110.5" y="40.5" width="4" height="19" fill="#B97B3C"/><rect x="115.5" y="40.5" width="4" height="19" fill="#8E5727"/><rect x="100.5" y="60.5" width="19" height="4" fill="#C68A4A"/><rect x="100.5" y="65.5" width="19" height="4" fill="#A9692F"/><rect x="100.5" y="70.5" width="19" height="4" fill="#B97B3C"/><rect x="100.5" y="75.5" width="19" height="4" fill="#8E5727"/></svg><b>Quadrados</b><span>Grupos de tacos alternados, como um tecido.</span></li>
+        <li><svg viewBox="0 0 120 80" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#6E4320"/><rect x="0" y="0" width="120" height="80" fill="#5A3518"/><polygon points="0,5 5,0 10,5 5,10" fill="#E6C07E"/><polygon points="0,75 5,70 10,75 5,80" fill="#E6C07E"/><polygon points="10,5 15,0 20,5 15,10" fill="#E6C07E"/><polygon points="10,75 15,70 20,75 15,80" fill="#E6C07E"/><polygon points="20,5 25,0 30,5 25,10" fill="#E6C07E"/><polygon points="20,75 25,70 30,75 25,80" fill="#E6C07E"/><polygon points="30,5 35,0 40,5 35,10" fill="#E6C07E"/><polygon points="30,75 35,70 40,75 35,80" fill="#E6C07E"/><polygon points="40,5 45,0 50,5 45,10" fill="#E6C07E"/><polygon points="40,75 45,70 50,75 45,80" fill="#E6C07E"/><polygon points="50,5 55,0 60,5 55,10" fill="#E6C07E"/><polygon points="50,75 55,70 60,75 55,80" fill="#E6C07E"/><polygon points="60,5 65,0 70,5 65,10" fill="#E6C07E"/><polygon points="60,75 65,70 70,75 65,80" fill="#E6C07E"/><polygon points="70,5 75,0 80,5 75,10" fill="#E6C07E"/><polygon points="70,75 75,70 80,75 75,80" fill="#E6C07E"/><polygon points="80,5 85,0 90,5 85,10" fill="#E6C07E"/><polygon points="80,75 85,70 90,75 85,80" fill="#E6C07E"/><polygon points="90,5 95,0 100,5 95,10" fill="#E6C07E"/><polygon points="90,75 95,70 100,75 95,80" fill="#E6C07E"/><polygon points="100,5 105,0 110,5 105,10" fill="#E6C07E"/><polygon points="100,75 105,70 110,75 105,80" fill="#E6C07E"/><polygon points="110,5 115,0 120,5 115,10" fill="#E6C07E"/><polygon points="110,75 115,70 120,75 115,80" fill="#E6C07E"/><polygon points="0,15 5,10 10,15 5,20" fill="#E6C07E"/><polygon points="110,15 115,10 120,15 115,20" fill="#E6C07E"/><polygon points="0,25 5,20 10,25 5,30" fill="#E6C07E"/><polygon points="110,25 115,20 120,25 115,30" fill="#E6C07E"/><polygon points="0,35 5,30 10,35 5,40" fill="#E6C07E"/><polygon points="110,35 115,30 120,35 115,40" fill="#E6C07E"/><polygon points="0,45 5,40 10,45 5,50" fill="#E6C07E"/><polygon points="110,45 115,40 120,45 115,50" fill="#E6C07E"/><polygon points="0,55 5,50 10,55 5,60" fill="#E6C07E"/><polygon points="110,55 115,50 120,55 115,60" fill="#E6C07E"/><polygon points="0,65 5,60 10,65 5,70" fill="#E6C07E"/><polygon points="110,65 115,60 120,65 115,70" fill="#E6C07E"/><rect x="10" y="10" width="100" height="60" fill="#5A3518"/><rect x="13" y="13" width="94" height="54" fill="#C68A4A"/><rect x="13.40" y="13.40" width="9.64" height="10.00" fill="#C68A4A"/><rect x="23.84" y="13.40" width="9.64" height="10.00" fill="#A9692F"/><rect x="34.29" y="13.40" width="9.64" height="10.00" fill="#B97B3C"/><rect x="44.73" y="13.40" width="9.64" height="10.00" fill="#8E5727"/><rect x="55.18" y="13.40" width="9.64" height="10.00" fill="#C68A4A"/><rect x="65.62" y="13.40" width="9.64" height="10.00" fill="#A9692F"/><rect x="76.07" y="13.40" width="9.64" height="10.00" fill="#B97B3C"/><rect x="86.51" y="13.40" width="9.64" height="10.00" fill="#8E5727"/><rect x="96.96" y="13.40" width="9.64" height="10.00" fill="#C68A4A"/><rect x="13.40" y="24.20" width="9.64" height="10.00" fill="#A9692F"/><rect x="23.84" y="24.20" width="9.64" height="10.00" fill="#B97B3C"/><rect x="34.29" y="24.20" width="9.64" height="10.00" fill="#8E5727"/><rect x="44.73" y="24.20" width="9.64" height="10.00" fill="#C68A4A"/><rect x="55.18" y="24.20" width="9.64" height="10.00" fill="#A9692F"/><rect x="65.62" y="24.20" width="9.64" height="10.00" fill="#B97B3C"/><rect x="76.07" y="24.20" width="9.64" height="10.00" fill="#8E5727"/><rect x="86.51" y="24.20" width="9.64" height="10.00" fill="#C68A4A"/><rect x="96.96" y="24.20" width="9.64" height="10.00" fill="#A9692F"/><rect x="13.40" y="35.00" width="9.64" height="10.00" fill="#B97B3C"/><rect x="23.84" y="35.00" width="9.64" height="10.00" fill="#8E5727"/><rect x="34.29" y="35.00" width="9.64" height="10.00" fill="#C68A4A"/><rect x="44.73" y="35.00" width="9.64" height="10.00" fill="#A9692F"/><rect x="55.18" y="35.00" width="9.64" height="10.00" fill="#B97B3C"/><rect x="65.62" y="35.00" width="9.64" height="10.00" fill="#8E5727"/><rect x="76.07" y="35.00" width="9.64" height="10.00" fill="#C68A4A"/><rect x="86.51" y="35.00" width="9.64" height="10.00" fill="#A9692F"/><rect x="96.96" y="35.00" width="9.64" height="10.00" fill="#B97B3C"/><rect x="13.40" y="45.80" width="9.64" height="10.00" fill="#8E5727"/><rect x="23.84" y="45.80" width="9.64" height="10.00" fill="#C68A4A"/><rect x="34.29" y="45.80" width="9.64" height="10.00" fill="#A9692F"/><rect x="44.73" y="45.80" width="9.64" height="10.00" fill="#B97B3C"/><rect x="55.18" y="45.80" width="9.64" height="10.00" fill="#8E5727"/><rect x="65.62" y="45.80" width="9.64" height="10.00" fill="#C68A4A"/><rect x="76.07" y="45.80" width="9.64" height="10.00" fill="#A9692F"/><rect x="86.51" y="45.80" width="9.64" height="10.00" fill="#B97B3C"/><rect x="96.96" y="45.80" width="9.64" height="10.00" fill="#8E5727"/><rect x="13.40" y="56.60" width="9.64" height="10.00" fill="#C68A4A"/><rect x="23.84" y="56.60" width="9.64" height="10.00" fill="#A9692F"/><rect x="34.29" y="56.60" width="9.64" height="10.00" fill="#B97B3C"/><rect x="44.73" y="56.60" width="9.64" height="10.00" fill="#8E5727"/><rect x="55.18" y="56.60" width="9.64" height="10.00" fill="#C68A4A"/><rect x="65.62" y="56.60" width="9.64" height="10.00" fill="#A9692F"/><rect x="76.07" y="56.60" width="9.64" height="10.00" fill="#B97B3C"/><rect x="86.51" y="56.60" width="9.64" height="10.00" fill="#8E5727"/><rect x="96.96" y="56.60" width="9.64" height="10.00" fill="#C68A4A"/></svg><b>Frisos e embutidos</b><span>Molduras e desenhos com madeiras de cores diferentes.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="obras">
+    <div class="wrap">
+      <h2>Obras</h2>
+      <div class="carrossel obras-car" aria-roledescription="carrossel" aria-label="Obras" style="--proporcao: 4 / 3">
+        <div class="slides">
+          <figure class="slide"><img class="" src="img/obras/flutuante-depois.jpg" srcset="img/obras/flutuante-depois-640.jpg 640w, img/obras/flutuante-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 860px" width="1440" height="1440" loading="lazy" alt="Pavimento flutuante"><figcaption><span>Pavimento flutuante</span><a href="galeria.html#flutuante">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/espinha-cercadura-depois.jpg" srcset="img/obras/espinha-cercadura-depois-640.jpg 640w, img/obras/espinha-cercadura-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 860px" width="1440" height="1440" loading="lazy" alt="Taco em espinha com cercadura"><figcaption><span>Taco em espinha com cercadura</span><a href="galeria.html#espinha-cercadura">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/soalho-pinho-depois.jpg" srcset="img/obras/soalho-pinho-depois-640.jpg 640w, img/obras/soalho-pinho-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 860px" width="1440" height="1440" loading="lazy" alt="Soalho em pinho"><figcaption><span>Soalho em pinho</span><a href="galeria.html#soalho-pinho">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/taco-quadrados-depois.jpg" srcset="img/obras/taco-quadrados-depois-640.jpg 640w, img/obras/taco-quadrados-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 860px" width="1440" height="1440" loading="lazy" alt="Taco em quadrados recuperado"><figcaption><span>Taco em quadrados recuperado</span><a href="galeria.html#taco-quadrados">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/espinha-sala-depois.jpg" srcset="img/obras/espinha-sala-depois-640.jpg 640w, img/obras/espinha-sala-depois.jpg 1440w" sizes="(max-width: 860px) 100vw, 860px" width="1440" height="1440" loading="lazy" alt="Taco em espinha numa sala"><figcaption><span>Taco em espinha numa sala</span><a href="galeria.html#espinha-sala">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/espinha-friso-depois.jpg" srcset="img/obras/espinha-friso-depois-640.jpg 640w, img/obras/espinha-friso-depois.jpg 720w" sizes="(max-width: 860px) 100vw, 860px" width="720" height="1600" loading="lazy" alt="Taco em espinha com friso"><figcaption><span>Taco em espinha com friso</span><a href="galeria.html#espinha-friso">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/escadas-pinho-depois.jpg" srcset="img/obras/escadas-pinho-depois-640.jpg 640w, img/obras/escadas-pinho-depois.jpg 1200w" sizes="(max-width: 860px) 100vw, 860px" width="1200" height="1600" loading="lazy" alt="Escada em pinho"><figcaption><span>Escada em pinho</span><a href="galeria.html#escadas-pinho">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/taco-filetes-depois.jpg" srcset="img/obras/taco-filetes-depois-640.jpg 640w, img/obras/taco-filetes-depois.jpg 432w" sizes="(max-width: 860px) 100vw, 860px" width="432" height="720" loading="lazy" alt="Taco em quadrados com filetes"><figcaption><span>Taco em quadrados com filetes</span><a href="galeria.html#taco-filetes">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/taco-embutidos-depois.jpg" srcset="img/obras/taco-embutidos-depois-640.jpg 640w, img/obras/taco-embutidos-depois.jpg 1200w" sizes="(max-width: 860px) 100vw, 860px" width="1200" height="1600" loading="lazy" alt="Taco com frisos e embutidos"><figcaption><span>Taco com frisos e embutidos</span><a href="galeria.html#taco-embutidos">Ver antes e depois</a></figcaption></figure>
+          <figure class="slide"><img class="" src="img/obras/espinha-nova-depois.jpg" srcset="img/obras/espinha-nova-depois-640.jpg 640w, img/obras/espinha-nova-depois.jpg 1600w" sizes="(max-width: 860px) 100vw, 860px" width="1600" height="1200" loading="lazy" alt="Taco em espinha novo"><figcaption><span>Taco em espinha novo</span><a href="galeria.html#espinha-nova">Ver antes e depois</a></figcaption></figure>
+          <button type="button" class="seta ant" aria-label="Obra anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="seta seg" aria-label="Obra seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="pontos"></div>
+      </div>
+      <a class="botao" href="galeria.html">Ver obras</a>
+
+      <p class="sub" id="como">Como trabalhamos</p>
+      <p class="intro">Do primeiro contacto ao chão pronto a usar.</p>
+      <ol class="passos">
+        <li><b>Contacto</b><span>Diz-nos onde fica a obra, que pavimento tem e em que estado está.</span></li>
+        <li><b>Visita e orçamento</b><span>Vamos ao local ver o chão e conversar sobre o resultado que pretende. O orçamento é gratuito.</span></li>
+        <li><b>Execução</b><span>Afagamento, envernizamento ou colocação, conforme o que ficou combinado.</span></li>
+        <li><b>Entrega</b><span>O pavimento fica terminado e limpo, pronto a usar.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sobre" class="alt">
+    <div class="wrap sobre">
+      <p class="ano"><small>no ofício desde</small>1988</p>
+      <div>
+        <h2>Sobre nós</h2>
+        <p>A empresa foi criada em 1997 e é gerida desde então por Abílio Trindade, que trabalha com afagamentos desde 1988.</p>
+        <p>É ele quem se desloca ao local para fazer o orçamento e conversar consigo sobre o que pretende para o seu pavimento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactos" class="contactos madeira-media">
+    <div class="wrap">
+      <h2>Peça um orçamento gratuito</h2>
+      <p class="intro">Ligue-nos ou envie-nos um e-mail com o local da obra, o tipo de pavimento que tem e o estado em que se encontra. Depois deslocamo-nos ao local para avaliar o trabalho e, juntos, encontramos a melhor solução para o resultado que pretende.</p>
+      <div class="linhas">
+        <div><h3>Telemóvel</h3><a class="tel" href="tel:+351962654267">962 654 267</a></div>
+        <div><h3>E-mail</h3><p><a href="mailto:abiliotrindade41@gmail.com?subject=Pedido%20de%20or%C3%A7amento">abiliotrindade41@gmail.com</a></p></div>
+        <div><h3>Morada</h3><p>Rua Professor Rómulo Carvalho, 14<br>2740-253 Porto Salvo</p><p class="nota">Sem atendimento presencial nesta morada.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="madeira-escura">
+  <div class="wrap">
+    <span>© <span class="ano-atual">2026</span> Abílio António Trindade</span>
+    <span>Site desenvolvido por Jéssica Trindade</span>
+  </div>
+</footer>
+<script>document.querySelectorAll('.ano-atual').forEach(e => e.textContent = new Date().getFullYear());</script>
+<script src="comparador.js?v=20261129"></script>
+<script src="carrossel.js?v=20261129"></script>
+</body>
+</html>
